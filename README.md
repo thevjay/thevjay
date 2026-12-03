@@ -1,4 +1,4 @@
-# Hi 👋, I'm Vijay K
+# Hi 👋, I'm Vijay J
 
 ### Backend / Full-Stack Developer | Node.js | TypeScript | Python | Go
 
